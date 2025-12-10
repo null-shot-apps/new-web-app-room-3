@@ -58,7 +58,7 @@ export default function Portfolio() {
               Web3 Developer & Content Creator
             </h2>
             <p className="text-xl md:text-2xl text-gray-300 max-w-3xl mx-auto">
-              Only God and web3 – please don't Rug me just vibe
+              Only God and web3 – please don&apos;t Rug me just vibe
             </p>
           </div>
         </div>
@@ -71,7 +71,7 @@ export default function Portfolio() {
             <h3 className="text-4xl font-bold mb-8 text-center">About Me</h3>
             <div className="bg-white/5 backdrop-blur-lg rounded-2xl p-8 border border-white/10">
               <p className="text-lg text-gray-300 leading-relaxed mb-6">
-                I'm Walintin (@Walintin_1 on X), a passionate Web3 enthusiast and content creator deeply immersed in the world of blockchain, crypto, and decentralized innovation.
+                I&apos;m Walintin (@Walintin_1 on X), a passionate Web3 enthusiast and content creator deeply immersed in the world of blockchain, crypto, and decentralized innovation.
               </p>
               <p className="text-lg text-gray-300 leading-relaxed mb-6">
                 My content revolves around emerging technologies delivering genuine utility: from privacy-focused tools and on-chain financial systems to AI-powered gaming, prediction platforms, and seamless Web2-to-Web3 transitions.
@@ -136,7 +136,7 @@ export default function Portfolio() {
             <h3 className="text-4xl font-bold mb-12 text-center">Get In Touch</h3>
             <div className="bg-white/5 backdrop-blur-lg rounded-2xl p-12 border border-white/10 text-center">
               <p className="text-xl text-gray-300 mb-8">
-                Let's connect and build the future of Web3 together!
+                Let&apos;s connect and build the future of Web3 together!
               </p>
               <div className="flex justify-center gap-8">
                 <a href="https://github.com/Walintin1" target="_blank" rel="noopener noreferrer" className="flex flex-col items-center gap-2 hover:text-purple-400 transition group">
@@ -174,4 +174,7 @@ export default function Portfolio() {
     </div>
   );
 }
+
+
+
 
